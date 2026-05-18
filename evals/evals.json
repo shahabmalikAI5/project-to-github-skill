@@ -1,0 +1,22 @@
+{
+  "skill_name": "project-to-github",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a Python project at /mnt/d/Data_all/Agentic_AI/obj_projects/interactive-oop-labs with 4 educational mini-projects (secure_banking.py, warehouse_tracker.py, transport_system.py, instrument_simulator.py). It's a coding project that needs proper naming, documentation, and commit structure before going to GitHub. Help me set this up completely.",
+      "expected_output": "Skill should: 1) Detect type as Python Package, 2) Analyze the OOP project structure, 3) Suggest 5 project names and file names, 4) Generate Python-appropriate docs (README, QUICKSTART, CONTRIBUTING, module docs), 5) Create 4 smart commits, 6) Setup GitHub repo, 7) Push and show success URL",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I created a Skill at /home/shahabmalik19414/.claude/skills/project-to-github/ with SKILL.md, references folder, and scripts. Now I want to publish it to GitHub. This is a Claude Skill, not a Python package. How should I upload it?",
+      "expected_output": "Skill should: 1) Detect type as Claude Skill (SKILL.md + references structure), 2) Analyze skill structure, 3) Suggest 5 project names for the skill, 4) Generate Skill-appropriate docs (setup guide, workflow reference), 5) Create 2-3 skill-focused commits, 6) Create GitHub repo, 7) Push with proper structure",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I have a tutorial project with markdown files at /mnt/d/Data_all/tutorials/python_web_scraping with files: README.md, 01_introduction.md, 02_setup.md, 03_basic_scraping.md, 04_advanced.md, and examples/ folder. This is a tutorial/guide, not a coding project. How do I publish it to GitHub?",
+      "expected_output": "Skill should: 1) Detect type as Tutorial/Documentation project, 2) Analyze learning structure and content, 3) Suggest 5 tutorial-appropriate names, 4) Generate tutorial docs (overview, learning path, prerequisites), 5) Create 2-3 content-focused commits, 6) Setup repo with doc structure, 7) Push and show learning path structure"
+    }
+  ]
+}
